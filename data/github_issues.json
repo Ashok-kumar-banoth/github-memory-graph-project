@@ -1,0 +1,22 @@
+[
+  {
+    "issue_id": 1,
+    "title": "Fix login bug",
+    "opened_by": "alice",
+    "assigned_to": "bob",
+    "comments": [
+      {"user": "charlie", "text": "I also faced this issue"},
+      {"user": "bob", "text": "Working on fix"}
+    ]
+  },
+  {
+    "issue_id": 2,
+    "title": "Improve UI design",
+    "opened_by": "david",
+    "assigned_to": "emma",
+    "comments": [
+      {"user": "emma", "text": "I'll update layout"},
+      {"user": "alice", "text": "Make sure mobile works"}
+    ]
+  }
+]
