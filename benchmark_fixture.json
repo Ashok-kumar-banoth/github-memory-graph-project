@@ -1,0 +1,50 @@
+{
+  "records": [
+    {"repo":"lab/atlas","issue_id":1,"title":"Login fails after migration","opened_by":"Ada","assigned_to":"Ben","body":"See #2. [component:auth]","comments":[{"user":"@BEN","text":"Reproduced"},{"user":"Cy","text":"Checking logs"}]},
+    {"repo":"lab/atlas","issue_id":2,"title":"Token refresh expiry","opened_by":"Cy","assigned_to":"Ada","body":"Related to #3 [component:auth]","comments":[{"user":"ada","text":"Investigating"}]},
+    {"repo":"lab/atlas","issue_id":3,"title":"Session cache invalidation","opened_by":"Dee","assigned_to":"Cy","body":"[component:cache]","comments":[]},
+    {"repo":"lab/atlas","issue_id":4,"title":"Login page typography","opened_by":"Eli","assigned_to":"Fran","body":"[component:ui]","comments":[]},
+    {"repo":"lab/atlas","issue_id":5,"title":"Mobile navigation menu","opened_by":"Fran","assigned_to":"Eli","body":"See #4 [component:ui]","comments":[]},
+    {"repo":"lab/atlas","issue_id":6,"title":"Database connection pooling","opened_by":"Gus","assigned_to":"Hana","body":"[component:storage]","comments":[]},
+    {"repo":"lab/atlas","issue_id":7,"title":"Slow query indexing","opened_by":"Hana","assigned_to":"Gus","body":"See #6 [component:storage]","comments":[]},
+    {"repo":"lab/atlas","issue_id":8,"title":"Release automation","opened_by":"Ivy","assigned_to":"Jin","body":"Follow lab/other#1 [component:build]","comments":[]},
+    {"repo":"lab/other","issue_id":1,"title":"Package signing certificate","opened_by":"Jin","assigned_to":"Ivy","body":"[component:build]","comments":[]},
+    {"repo":"lab/other","issue_id":2,"title":"Login keyboard accessibility","opened_by":"Kai","assigned_to":"Lou","body":"[component:ui]","comments":[]},
+    {"repo":"lab/atlas","issue_id":9,"title":"Cache metrics export","opened_by":"Dee","assigned_to":"Cy","body":"Reference #3","comments":[{"user":"CY","text":"Metrics added"},{"user":"cy","text":"Dashboard ready"}]},
+    {"repo":"lab/atlas","issue_id":10,"title":"Documentation formatting","opened_by":"Mo","assigned_to":null,"body":"No relation to login; literal example #99","comments":[]}
+  ],
+  "gold_relations": [
+    ["developer:ada","opened_issue","issue:lab/atlas#1"],["developer:ben","assigned_to","issue:lab/atlas#1"],["developer:ben","commented_on","issue:lab/atlas#1"],["developer:cy","commented_on","issue:lab/atlas#1"],["issue:lab/atlas#1","references","issue:lab/atlas#2"],["issue:lab/atlas#1","affects","component:lab/atlas/auth"],
+    ["developer:cy","opened_issue","issue:lab/atlas#2"],["developer:ada","assigned_to","issue:lab/atlas#2"],["developer:ada","commented_on","issue:lab/atlas#2"],["issue:lab/atlas#2","references","issue:lab/atlas#3"],["issue:lab/atlas#2","affects","component:lab/atlas/auth"],
+    ["developer:dee","opened_issue","issue:lab/atlas#3"],["developer:cy","assigned_to","issue:lab/atlas#3"],["issue:lab/atlas#3","affects","component:lab/atlas/cache"],
+    ["developer:eli","opened_issue","issue:lab/atlas#4"],["developer:fran","assigned_to","issue:lab/atlas#4"],["issue:lab/atlas#4","affects","component:lab/atlas/ui"],
+    ["developer:fran","opened_issue","issue:lab/atlas#5"],["developer:eli","assigned_to","issue:lab/atlas#5"],["issue:lab/atlas#5","references","issue:lab/atlas#4"],["issue:lab/atlas#5","affects","component:lab/atlas/ui"],
+    ["developer:gus","opened_issue","issue:lab/atlas#6"],["developer:hana","assigned_to","issue:lab/atlas#6"],["issue:lab/atlas#6","affects","component:lab/atlas/storage"],
+    ["developer:hana","opened_issue","issue:lab/atlas#7"],["developer:gus","assigned_to","issue:lab/atlas#7"],["issue:lab/atlas#7","references","issue:lab/atlas#6"],["issue:lab/atlas#7","affects","component:lab/atlas/storage"],
+    ["developer:ivy","opened_issue","issue:lab/atlas#8"],["developer:jin","assigned_to","issue:lab/atlas#8"],["issue:lab/atlas#8","references","issue:lab/other#1"],["issue:lab/atlas#8","affects","component:lab/atlas/build"],
+    ["developer:jin","opened_issue","issue:lab/other#1"],["developer:ivy","assigned_to","issue:lab/other#1"],["issue:lab/other#1","affects","component:lab/other/build"],
+    ["developer:kai","opened_issue","issue:lab/other#2"],["developer:lou","assigned_to","issue:lab/other#2"],["issue:lab/other#2","affects","component:lab/other/ui"],
+    ["developer:dee","opened_issue","issue:lab/atlas#9"],["developer:cy","assigned_to","issue:lab/atlas#9"],["developer:cy","commented_on","issue:lab/atlas#9"],["issue:lab/atlas#9","references","issue:lab/atlas#3"],
+    ["developer:mo","opened_issue","issue:lab/atlas#10"]
+  ],
+  "queries": [
+    {"anchor":["lab/atlas",1],"text":"login authentication token session cache","relevant":["lab/atlas#2","lab/atlas#3","lab/atlas#9"]},
+    {"anchor":["lab/atlas",2],"text":"session cache metrics","relevant":["lab/atlas#1","lab/atlas#3","lab/atlas#9"]},
+    {"anchor":["lab/atlas",3],"text":"invalidated token login cache","relevant":["lab/atlas#1","lab/atlas#2","lab/atlas#9"]},
+    {"anchor":["lab/atlas",4],"text":"mobile page navigation","relevant":["lab/atlas#5"]},
+    {"anchor":["lab/atlas",5],"text":"login typography","relevant":["lab/atlas#4"]},
+    {"anchor":["lab/atlas",6],"text":"slow database indexing","relevant":["lab/atlas#7"]},
+    {"anchor":["lab/atlas",7],"text":"connection pool","relevant":["lab/atlas#6"]},
+    {"anchor":["lab/atlas",8],"text":"package signing","relevant":["lab/other#1"]},
+    {"anchor":["lab/other",1],"text":"release automation","relevant":["lab/atlas#8"]},
+    {"anchor":["lab/atlas",9],"text":"session expiry cache","relevant":["lab/atlas#1","lab/atlas#2","lab/atlas#3"]},
+    {"anchor":["lab/other",2],"text":"unrelated keyboard issue","relevant":[]},
+    {"anchor":["lab/atlas",10],"text":"documentation punctuation","relevant":[]}
+  ],
+  "paths":[
+    {"from":["lab/atlas",1],"to":["lab/atlas",9],"distance":2},
+    {"from":["lab/atlas",8],"to":["lab/other",1],"distance":1},
+    {"from":["lab/atlas",4],"to":["lab/atlas",5],"distance":1},
+    {"from":["lab/atlas",1],"to":["lab/other",2],"distance":null}
+  ]
+}

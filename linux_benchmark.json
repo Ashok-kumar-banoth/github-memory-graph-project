@@ -1,0 +1,771 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "fixture_hash": "fc6b23bfa23af8f0f5709335562da99b46dcf5d08168dcfad238bbaab3c3c5d3",
+  "relations": {
+    "precision": 0.9772727272727273,
+    "recall": 1.0,
+    "f1": 0.9885057471264368,
+    "tp": 43,
+    "fp": 1,
+    "fn": 0
+  },
+  "entities": {
+    "precision": 0.9696969696969697,
+    "recall": 1.0,
+    "f1": 0.9846153846153847,
+    "tp": 32,
+    "fp": 1,
+    "fn": 0
+  },
+  "endpoint_collapsed": {
+    "precision": 0.975609756097561,
+    "recall": 0.9302325581395349,
+    "f1": 0.9523809523809524,
+    "tp": 40,
+    "fp": 1,
+    "fn": 3
+  },
+  "false_relations": [
+    [
+      "issue:lab/atlas#10",
+      "references",
+      "issue:lab/atlas#99"
+    ]
+  ],
+  "missed_relations": [],
+  "evidence_count": 45,
+  "consistent": true,
+  "retrieval_at_3": {
+    "keyword": {
+      "precision": 0.466667,
+      "recall": 0.866667,
+      "mrr": 1.0,
+      "ndcg": 0.893856
+    },
+    "tfidf": {
+      "precision": 0.433333,
+      "recall": 0.833333,
+      "mrr": 1.0,
+      "ndcg": 0.876536
+    },
+    "graph": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "hybrid": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    }
+  },
+  "queries": [
+    {
+      "anchor": "issue:lab/atlas#1",
+      "query": "login authentication token session cache",
+      "relevant": [
+        "issue:lab/atlas#2",
+        "issue:lab/atlas#3",
+        "issue:lab/atlas#9"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#10",
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#4",
+          "issue:lab/atlas#9",
+          "issue:lab/other#2"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#10"
+        ],
+        "graph": [
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#10"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7039180890341347
+        },
+        "tfidf": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217
+        },
+        "graph": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#2",
+      "query": "session cache metrics",
+      "relevant": [
+        "issue:lab/atlas#1",
+        "issue:lab/atlas#3",
+        "issue:lab/atlas#9"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9"
+        ],
+        "graph": [
+          "issue:lab/atlas#1",
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#1"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217
+        },
+        "tfidf": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217
+        },
+        "graph": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#3",
+      "query": "invalidated token login cache",
+      "relevant": [
+        "issue:lab/atlas#1",
+        "issue:lab/atlas#2",
+        "issue:lab/atlas#9"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#1",
+          "issue:lab/atlas#10",
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#4",
+          "issue:lab/atlas#9",
+          "issue:lab/other#2"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#10",
+          "issue:lab/atlas#1"
+        ],
+        "graph": [
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#1"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#9",
+          "issue:lab/atlas#1",
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#10"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7039180890341347
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 0.46927872602275644
+        },
+        "graph": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#4",
+      "query": "mobile page navigation",
+      "relevant": [
+        "issue:lab/atlas#5"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#5"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#5"
+        ],
+        "graph": [
+          "issue:lab/atlas#5"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#5"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#5",
+      "query": "login typography",
+      "relevant": [
+        "issue:lab/atlas#4"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#4",
+          "issue:lab/atlas#1",
+          "issue:lab/atlas#10",
+          "issue:lab/other#2"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#10",
+          "issue:lab/atlas#1"
+        ],
+        "graph": [
+          "issue:lab/atlas#4"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#4",
+          "issue:lab/other#2",
+          "issue:lab/atlas#10",
+          "issue:lab/atlas#1"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#6",
+      "query": "slow database indexing",
+      "relevant": [
+        "issue:lab/atlas#7"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#7"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#7"
+        ],
+        "graph": [
+          "issue:lab/atlas#7"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#7"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#7",
+      "query": "connection pool",
+      "relevant": [
+        "issue:lab/atlas#6"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#6"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#6"
+        ],
+        "graph": [
+          "issue:lab/atlas#6"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#6"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#8",
+      "query": "package signing",
+      "relevant": [
+        "issue:lab/other#1"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/other#1"
+        ],
+        "tfidf": [
+          "issue:lab/other#1"
+        ],
+        "graph": [
+          "issue:lab/other#1"
+        ],
+        "hybrid": [
+          "issue:lab/other#1"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/other#1",
+      "query": "release automation",
+      "relevant": [
+        "issue:lab/atlas#8"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#8"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#8"
+        ],
+        "graph": [
+          "issue:lab/atlas#8"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#8"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "tfidf": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "graph": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/atlas#9",
+      "query": "session expiry cache",
+      "relevant": [
+        "issue:lab/atlas#1",
+        "issue:lab/atlas#2",
+        "issue:lab/atlas#3"
+      ],
+      "rankings": {
+        "keyword": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#2"
+        ],
+        "tfidf": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#2"
+        ],
+        "graph": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#1",
+          "issue:lab/atlas#2"
+        ],
+        "hybrid": [
+          "issue:lab/atlas#3",
+          "issue:lab/atlas#2",
+          "issue:lab/atlas#1"
+        ]
+      },
+      "metrics": {
+        "keyword": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217
+        },
+        "tfidf": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.7653606369886217
+        },
+        "graph": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "empty_result": {}
+    },
+    {
+      "anchor": "issue:lab/other#2",
+      "query": "unrelated keyboard issue",
+      "relevant": [],
+      "rankings": {
+        "keyword": [],
+        "tfidf": [],
+        "graph": [],
+        "hybrid": []
+      },
+      "metrics": {},
+      "empty_result": {
+        "keyword": true,
+        "tfidf": true,
+        "graph": true,
+        "hybrid": true
+      }
+    },
+    {
+      "anchor": "issue:lab/atlas#10",
+      "query": "documentation punctuation",
+      "relevant": [],
+      "rankings": {
+        "keyword": [],
+        "tfidf": [],
+        "graph": [],
+        "hybrid": []
+      },
+      "metrics": {},
+      "empty_result": {
+        "keyword": true,
+        "tfidf": true,
+        "graph": true,
+        "hybrid": true
+      }
+    }
+  ],
+  "paths": [
+    {
+      "expected": 2,
+      "actual": 2,
+      "evidence": [
+        {
+          "head": "developer:cy",
+          "relation": "commented_on",
+          "tail": "issue:lab/atlas#1",
+          "evidence": [
+            {
+              "source": "issue:lab/atlas#1",
+              "field": "comments/1/user",
+              "excerpt": "Cy",
+              "snapshot_hash": "c7b9f1830974b9efb8137627763e47a3d27b5e4793c3660caeb75d13d37271cf",
+              "method": "structured",
+              "confidence": 1.0
+            }
+          ]
+        },
+        {
+          "head": "developer:cy",
+          "relation": "assigned_to",
+          "tail": "issue:lab/atlas#9",
+          "evidence": [
+            {
+              "source": "issue:lab/atlas#9",
+              "field": "assigned_to",
+              "excerpt": "Cy",
+              "snapshot_hash": "af5aa073b4c03f0fb8c90f3913737a9ee74d1906cee6c1382676e5813e12d269",
+              "method": "structured",
+              "confidence": 1.0
+            }
+          ]
+        }
+      ],
+      "supported": true
+    },
+    {
+      "expected": 1,
+      "actual": 1,
+      "evidence": [
+        {
+          "head": "issue:lab/atlas#8",
+          "relation": "references",
+          "tail": "issue:lab/other#1",
+          "evidence": [
+            {
+              "source": "issue:lab/atlas#8",
+              "field": "body",
+              "excerpt": "lab/other#1",
+              "snapshot_hash": "0687a5547494ed97f3dffcffb09126c9b6aace5a265b7a81ee510ef8c2da1ae9",
+              "method": "mention",
+              "confidence": 0.8
+            }
+          ]
+        }
+      ],
+      "supported": true
+    },
+    {
+      "expected": 1,
+      "actual": 1,
+      "evidence": [
+        {
+          "head": "issue:lab/atlas#5",
+          "relation": "references",
+          "tail": "issue:lab/atlas#4",
+          "evidence": [
+            {
+              "source": "issue:lab/atlas#5",
+              "field": "body",
+              "excerpt": "#4",
+              "snapshot_hash": "65c2d28a40840a1fb4a8a19aa3c1270e4fce754cacbf4accf30c7dfabb41aedc",
+              "method": "mention",
+              "confidence": 0.8
+            }
+          ]
+        }
+      ],
+      "supported": true
+    },
+    {
+      "expected": null,
+      "actual": null,
+      "evidence": [],
+      "supported": true
+    }
+  ],
+  "path_correct": 4,
+  "scale": [
+    {
+      "issues": 100,
+      "nodes": 151,
+      "triples": 299,
+      "ingest_ms": 6.05023799994342,
+      "replay_ms": 3.646874999958527,
+      "replay_changes": 0,
+      "update_ms": 0.08105199992769485,
+      "median_2hop_ms": 0.014432000000397238,
+      "consistent": true
+    },
+    {
+      "issues": 1000,
+      "nodes": 1051,
+      "triples": 2999,
+      "ingest_ms": 49.50910800005204,
+      "replay_ms": 22.43371700001262,
+      "replay_changes": 0,
+      "update_ms": 0.1073520001000361,
+      "median_2hop_ms": 0.10292500002151428,
+      "consistent": true
+    },
+    {
+      "issues": 5000,
+      "nodes": 5051,
+      "triples": 14999,
+      "ingest_ms": 240.69754799995735,
+      "replay_ms": 102.13750799994159,
+      "replay_changes": 0,
+      "update_ms": 0.07053599995288096,
+      "median_2hop_ms": 0.7088835000104154,
+      "consistent": true
+    }
+  ]
+}
